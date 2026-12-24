@@ -54,7 +54,7 @@
     "@playwright/test": "^1.66.0",
     "@tanstack/router-plugin": "^1.169.0",
     "@types/node": "latest",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "latest",
     "autoprefixer": "^10.7.1",
